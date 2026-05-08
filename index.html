@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Planner</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Travel Planner</h1>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>Select Destinations</h2>
+
+            <div class="option-box">
+                <label>
+                    <input type="checkbox" class="destination" value="Paris" data-name="Paris">
+                    Paris
+                </label>
+            </div>
+
+            <div class="option-box">
+                <label>
+                    <input type="checkbox" class="destination" value="Tokyo" data-name="Tokyo">
+                    Tokyo
+                </label>
+            </div>
+
+            <div class="option-box">
+                <label>
+                    <input type="checkbox" class="destination" value="New York" data-name="New York">
+                    New York
+                </label>
+            </div>
+
+            <div class="option-box">
+                <label>
+                    <input type="checkbox" class="destination" value="London" data-name="London">
+                    London
+                </label>
+            </div>
+        </section>
+
+
+        <section class="card">
+            <h2>Select Dates</h2>
+
+            <div class="date-group">
+                <label>Start Date</label>
+                <input type="date" id="start-date">
+            </div>
+
+            <div class="date-group">
+                <label>End Date</label>
+                <input type="date" id="end-date">
+            </div>
+        </section>
+
+
+        <section class="card">
+            <h2>Select Activities</h2>
+
+            <div class="option-box">
+                <label>
+                    <input type="checkbox" class="activity" value="100" data-name="City Tour">
+                    City Tour ($100)
+                </label>
+            </div>
+
+            <div class="option-box">
+                <label>
+                    <input type="checkbox" class="activity" value="60" data-name="Museum Visit">
+                    Museum Visit ($60)
+                </label>
+            </div>
+
+            <div class="option-box">
+                <label>
+                    <input type="checkbox" class="activity" value="250" data-name="Adventure Sports">
+                    Adventure Sports ($250)
+                </label>
+            </div>
+
+            <div class="option-box">
+                <label>
+                    <input type="checkbox" class="activity" value="80" data-name="Beach Relaxation">
+                    Beach Relaxation ($80)
+                </label>
+            </div>
+        </section>
+
+
+        <section class="card summary-card">
+            <h2>Trip Summary</h2>
+
+            <div class="summary-box">
+                <h3>Selected Destinations</h3>
+                <ul id="destination-list"></ul>
+            </div>
+
+            <div class="summary-box">
+                <h3>Selected Activities</h3>
+                <ul id="activity-list"></ul>
+            </div>
+
+            <div class="summary-box">
+                <h3>Trip Dates</h3>
+                <p id="date-summary">No dates selected</p>
+            </div>
+
+            <div class="budget-box">
+                <h3>Estimated Budget</h3>
+                <p id="budget">$0</p>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

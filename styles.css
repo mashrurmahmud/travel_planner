@@ -1,0 +1,59 @@
+* {
+}
+
+.option-box:hover {
+    background: #dbeaff;
+}
+
+.option-box label {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.date-group {
+    margin-bottom: 20px;
+}
+
+.date-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.date-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.summary-box {
+    margin-bottom: 20px;
+}
+
+.summary-box ul {
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+.budget-box {
+    background: #1e88e5;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.budget-box p {
+    font-size: 32px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 28px;
+    }
+}
